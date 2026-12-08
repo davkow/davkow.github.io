@@ -1,0 +1,21 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "David Kowalsky"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  copyright = "© 2026 David Kowalsky"
+
+[params.author]
+  name = "David Kowalsky"
+  headline = "Technical Writer | Documentation Engineer"
+  bio = "I write documentation for people and AI agents."
+  links = [
+    { linkedin = "https://www.linkedin.com/in/davidkowalsky" },
+    { github = "https://github.com/davkow" },
+  ]

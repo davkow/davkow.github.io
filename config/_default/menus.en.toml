@@ -1,0 +1,20 @@
+[[main]]
+  name = "Portfolio"
+  pageRef = "portfolio"
+  weight = 10
+
+# Resources is hidden until the page is ready. To enable it, uncomment this block.
+# [[main]]
+#   name = "Resources"
+#   pageRef = "resources"
+#   weight = 20
+
+[[main]]
+  name = "About"
+  pageRef = "about"
+  weight = 30
+
+[[footer]]
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/davidkowalsky"
+  weight = 10
