@@ -26,7 +26,7 @@ Documentation for the first beta release of Workforce Planning, an internal ente
 
 ### F5 
 
-Installation procedures in a How to format for BIG-IP Next, F5's planned next-generation successor to BIG-IP (development later discontinued).
+Installation procedures in a how-to format for BIG-IP Next, F5's planned next-generation successor to BIG-IP (development later discontinued).
 
 - [How to: Install BIG-IP Next tenant on VELOS](../pdfs/how_to_install_big_ip_next_tenant.pdf)
 
